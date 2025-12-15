@@ -1,0 +1,5 @@
+﻿  MyForm.cpp
+C:\Users\jvela\source\repos\proyecto 1\proyecto 1\MyForm.h(617,22): warning C4101: 'e': variable local sin referencia
+C:\Users\jvela\source\repos\proyecto 1\proyecto 1\MyForm.h(941,21): warning C4101: 'e': variable local sin referencia
+  Cancion.obj : se encontró un módulo MSIL; vinculación incremental deshabilitada para MSIL; ejecutando vínculo completo
+  proyecto 1.vcxproj -> C:\Users\jvela\source\repos\proyecto 1\Debug\proyecto 1.exe
